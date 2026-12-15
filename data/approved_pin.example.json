@@ -1,0 +1,11 @@
+{
+  "approval": "APPROVED",
+  "publish_status": "READY",
+  "product_name": "Example product",
+  "affiliate_url": "https://www.amazon.in/dp/EXAMPLE/?tag=YOURTAG-21",
+  "image_url": "https://example.com/your-authorized-pin-image.png",
+  "board_id": "YOUR_BOARD_ID",
+  "pin_title": "A Useful Product for Everyday Life",
+  "pin_description": "A practical product idea for everyday use. #ad #CommissionsEarned",
+  "keywords": "everyday essentials, product ideas"
+}
